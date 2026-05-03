@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Canyon" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorError">@color/colorError</item>
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="materialButtonStyle">@style/Widget.Canyon.Button</item>
+        <item name="textInputStyle">@style/Widget.Canyon.TextInput</item>
+        <item name="materialCardViewStyle">@style/Widget.Canyon.Card</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="shapeAppearanceLargeComponent">@style/ShapeAppearance.Canyon.Large</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Canyon.Medium</item>
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Canyon.Small</item>
+    </style>
+</resources>

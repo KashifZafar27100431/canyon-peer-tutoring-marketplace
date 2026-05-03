@@ -1,0 +1,42 @@
+# --- Build outputs & generated artifacts ---
+**/build/*
+**/out/
+**/bin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Keep generated Javadoc in version control
+!build/docs/
+!build/docs/**
+!app/build/docs/
+!app/build/docs/**
+
+# --- Gradle & local environment ---
+.gradle/
+local.properties
+
+# --- IDE/editor files ---
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# --- OS/temp/log files ---
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.swp
+*.swo
+*.log
+
+# --- Documentation source files ---
+*.md
+
+# --- Claude files ---
+.claude/
+*.claude
+CLAUDE*
+app/build/

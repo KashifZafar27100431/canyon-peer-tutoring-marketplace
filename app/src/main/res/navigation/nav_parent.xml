@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_parent"
+    app:startDestination="@id/nav_home">
+
+    <fragment android:id="@+id/nav_home"
+        android:name="com.canyon.tutoring.ui.parent.ParentHomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_parent_home">
+        <action android:id="@+id/action_parentHome_to_childSessions"
+            app:destination="@id/childSessionsFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/nav_children"
+        android:name="com.canyon.tutoring.ui.parent.LinkChildFragment"
+        android:label="@string/nav_children"
+        tools:layout="@layout/fragment_link_child">
+        <action android:id="@+id/action_linkChildren_to_childSessions"
+            app:destination="@id/childSessionsFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/nav_profile"
+        android:name="com.canyon.tutoring.ui.shared.ProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_profile">
+        <action
+            android:id="@+id/action_profile_to_parentEditProfile"
+            app:destination="@id/parentEditProfileFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/parentEditProfileFragment"
+        android:name="com.canyon.tutoring.ui.parent.ParentEditProfileFragment"
+        android:label="@string/edit_profile"
+        tools:layout="@layout/fragment_edit_profile" />
+
+    <fragment android:id="@+id/childSessionsFragment"
+        android:name="com.canyon.tutoring.ui.parent.ChildSessionsFragment"
+        android:label="@string/child_sessions"
+        tools:layout="@layout/fragment_child_sessions">
+        <argument android:name="childId" app:argType="string" />
+        <argument android:name="childName" app:argType="string" />
+        <argument android:name="childEmail" app:argType="string" android:defaultValue="" />
+        <argument android:name="childGrade" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <fragment android:id="@+id/messagesFragment"
+        android:name="com.canyon.tutoring.ui.shared.MessagesFragment"
+        android:label="@string/nav_messages"
+        tools:layout="@layout/fragment_messages">
+        <action android:id="@+id/action_messages_to_chat" app:destination="@id/chatFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/chatFragment"
+        android:name="com.canyon.tutoring.ui.shared.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+        <argument android:name="chatId" app:argType="string" />
+        <argument android:name="otherUserName" app:argType="string" />
+    </fragment>
+</navigation>

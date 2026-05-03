@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="subjects">
+        <item>Math</item>
+        <item>Science</item>
+        <item>English</item>
+        <item>Computer Science</item>
+        <item>History</item>
+        <item>Physics</item>
+        <item>Chemistry</item>
+        <item>Biology</item>
+        <item>Spanish</item>
+        <item>French</item>
+        <item>SAT Prep</item>
+        <item>Statistics</item>
+    </string-array>
+
+    <string-array name="academic_years">
+        <item>Freshman</item>
+        <item>Sophmore</item>
+        <item>Junior</item>
+        <item>Senior</item>
+        <item>Super Senior</item>
+    </string-array>
+
+    <string-array name="activity_ranges">
+        <item>Last 24 Hours</item>
+        <item>Last 30 Days</item>
+        <item>Last 12 Months</item>
+        <item>All Activity</item>
+    </string-array>
+</resources>

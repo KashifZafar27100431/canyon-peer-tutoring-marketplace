@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_admin"
+    app:startDestination="@id/nav_admin_dashboard">
+
+    <fragment android:id="@+id/nav_admin_dashboard"
+        android:name="com.canyon.tutoring.ui.admin.AdminDashboardFragment"
+        android:label="@string/nav_dashboard"
+        tools:layout="@layout/fragment_admin_dashboard" />
+
+    <fragment android:id="@+id/nav_admin_users"
+        android:name="com.canyon.tutoring.ui.admin.UserManagementFragment"
+        android:label="@string/nav_users"
+        tools:layout="@layout/fragment_user_management" />
+
+    <fragment android:id="@+id/nav_admin_verification"
+        android:name="com.canyon.tutoring.ui.admin.TutorVerificationFragment"
+        android:label="@string/nav_verify"
+        tools:layout="@layout/fragment_tutor_verification" />
+
+    <fragment android:id="@+id/nav_admin_analytics"
+        android:name="com.canyon.tutoring.ui.admin.AdminAnalyticsFragment"
+        android:label="@string/nav_analytics"
+        tools:layout="@layout/fragment_admin_analytics" />
+
+    <fragment android:id="@+id/nav_admin_logs"
+        android:name="com.canyon.tutoring.ui.admin.AdminLogsFragment"
+        android:label="@string/nav_logs"
+        tools:layout="@layout/fragment_admin_logs" />
+
+    <fragment android:id="@+id/messagesFragment"
+        android:name="com.canyon.tutoring.ui.shared.MessagesFragment"
+        android:label="@string/nav_messages"
+        tools:layout="@layout/fragment_messages">
+        <action android:id="@+id/action_messages_to_chat" app:destination="@id/chatFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/chatFragment"
+        android:name="com.canyon.tutoring.ui.shared.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat">
+        <argument android:name="chatId" app:argType="string" />
+        <argument android:name="otherUserName" app:argType="string" />
+    </fragment>
+</navigation>

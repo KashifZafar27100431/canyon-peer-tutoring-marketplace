@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="pending_requests_count">
+        <item quantity="one">%d pending request</item>
+        <item quantity="other">%d pending requests</item>
+    </plurals>
+    <plurals name="blocked_slots_count">
+        <item quantity="one">%d blocked slot</item>
+        <item quantity="other">%d blocked slots</item>
+    </plurals>
+</resources>

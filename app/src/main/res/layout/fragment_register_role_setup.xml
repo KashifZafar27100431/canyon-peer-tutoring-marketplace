@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_padding">
+
+        <TextView android:id="@+id/tvRoleSetupTitle" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="@string/role_setup"
+            android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_headline"
+            android:textStyle="bold" />
+
+        <LinearLayout android:id="@+id/layoutStudentSetup" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilAcademicYear"
+                style="@style/Widget.Canyon.TextInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_md"
+                android:hint="@string/academic_year"
+                app:boxCornerRadiusBottomEnd="26dp"
+                app:boxCornerRadiusBottomStart="26dp"
+                app:boxCornerRadiusTopEnd="26dp"
+                app:boxCornerRadiusTopStart="26dp"
+                app:endIconMode="dropdown_menu">
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView android:id="@+id/actvAcademicYear"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:dropDownVerticalOffset="@dimen/spacing_xs"
+                    android:inputType="none"
+                    android:paddingStart="@dimen/spacing_md"
+                    android:paddingEnd="@dimen/spacing_md"
+                    android:popupBackground="@drawable/bg_dropdown_menu"
+                    android:textColor="@color/colorTextPrimary"
+                    android:textSize="@dimen/text_body" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutTutorSetup" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md" android:text="@string/select_subjects"
+                android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body" />
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipGroupTutorSubjects"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_sm" />
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilHourlyRate"
+                style="@style/Widget.Canyon.TextInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_md"
+                app:startIconDrawable="@drawable/ic_attach_money">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etHourlyRate"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="@string/hourly_rate" android:inputType="numberDecimal" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilEducation"
+                style="@style/Widget.Canyon.TextInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_md">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEducation"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="@string/education" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilBio"
+                style="@style/Widget.Canyon.TextInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_md">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etBio"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="@string/bio" android:inputType="textMultiLine" android:minLines="3" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutParentSetup" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md" android:text="@string/add_child"
+                android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body" />
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/layoutAdminSetup" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilAccessCode"
+                style="@style/Widget.Canyon.TextInput" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:layout_marginTop="@dimen/spacing_md">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAccessCode"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:hint="@string/access_code" android:inputType="textPassword" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCreateAccount"
+            style="@style/Widget.Canyon.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:text="@string/create_account" />
+
+        <ProgressBar android:id="@+id/progressBar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="center" android:layout_marginTop="@dimen/spacing_md"
+            android:visibility="gone" />
+    </LinearLayout>
+</ScrollView>

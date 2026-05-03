@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Canyon Tutoring</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_continue">Sign in to continue</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="sign_in">Sign In</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="sign_out">Sign Out</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="create_account">Create Account</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="reset_password">Reset Password</string>
+    <string name="send_reset_code">Send Reset Code</string>
+    <string name="send_reset_link">Send Reset Link</string>
+    <string name="reset_email_sent">Password reset email sent!</string>
+    <string name="check_email">Check your email for instructions</string>
+    <string name="back_to_login">Back to Login</string>
+
+    <!-- Registration -->
+    <string name="choose_your_role">Choose Your Role</string>
+    <string name="student">Student</string>
+    <string name="tutor">Tutor</string>
+    <string name="parent">Parent</string>
+    <string name="admin">Admin</string>
+    <string name="advisor">Academic Advisor</string>
+    <string name="student_desc">Find tutors and book sessions</string>
+    <string name="tutor_desc">Teach and earn money</string>
+    <string name="parent_desc">Monitor your child\'s learning</string>
+    <string name="admin_desc">Manage the platform</string>
+    <string name="advisor_desc">Guide assigned students</string>
+    <string name="advisor_email_requirement">Advisor accounts require a LUMS email ending with @lums.edu.pk.</string>
+    <string name="advisor_login_hint">Academic advisors sign in here with their @lums.edu.pk email.</string>
+    <string name="personal_info">Personal Information</string>
+    <string name="role_setup">Role Setup</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="skip">Skip</string>
+    <string name="get_started">Get Started</string>
+    <string name="terms_agree">I agree to the Terms of Service and Privacy Policy</string>
+    <string name="password_strength_weak">Weak</string>
+    <string name="password_strength_medium">Medium</string>
+    <string name="password_strength_strong">Strong</string>
+    <string name="access_code">Access Code</string>
+    <string name="hourly_rate">Hourly Rate</string>
+    <string name="education">Education</string>
+    <string name="bio">Bio</string>
+    <string name="grade">Grade</string>
+    <string name="academic_year">Academic Year</string>
+    <string name="select_subjects">Select Subjects</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Find Expert Tutors</string>
+    <string name="onboarding_title_2">Book Sessions Easily</string>
+    <string name="onboarding_title_3">Track Your Progress</string>
+    <string name="onboarding_subtitle_1">Browse through verified tutors in any subject and find the perfect match for your learning needs.</string>
+    <string name="onboarding_subtitle_2">Schedule tutoring sessions at times that work for you with just a few taps.</string>
+    <string name="onboarding_subtitle_3">Monitor your learning journey with detailed analytics and session history.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_sessions">Sessions</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_requests">Requests</string>
+    <string name="nav_schedule">Schedule</string>
+    <string name="nav_wallet">Wallet</string>
+    <string name="nav_children">Children</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_users">Users</string>
+    <string name="nav_students">Students</string>
+    <string name="nav_recommendations">Recommendations</string>
+    <string name="nav_verify">Verify</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_logs">Logs</string>
+    <string name="student_activity">Student Activity</string>
+    <string name="view_activity">View Activity</string>
+    <string name="recommend_tutor">Recommend Tutor</string>
+    <string name="session_history">Session History</string>
+    <string name="tutoring_hours">Tutoring Hours</string>
+    <string name="completed_sessions_label">Completed</string>
+    <string name="upcoming_sessions_label">Upcoming</string>
+    <string name="subjects_seeking_help">Subjects seeking help: %1$s</string>
+    <string name="no_subjects_yet">none yet</string>
+
+    <!-- Student Home -->
+    <string name="hello_greeting">Hello, %s!</string>
+    <string name="ready_to_learn">Ready to learn something new?</string>
+    <string name="find_a_tutor">Find a Tutor</string>
+    <string name="upcoming_sessions">Upcoming Sessions</string>
+    <string name="recommended_tutors">Recommended Tutors</string>
+    <string name="advisor_recommendations">Academic Advisor Recommended</string>
+    <string name="view_all">View All</string>
+    <string name="no_upcoming_sessions">No upcoming sessions</string>
+    <string name="no_advisor_recommendations">No advisor recommendations yet</string>
+    <string name="book_first_session">Book your first session to get started!</string>
+
+    <!-- Find Tutor -->
+    <string name="search_tutors">Search tutors…</string>
+    <string name="filter">Filter</string>
+    <string name="sort_by">Sort By</string>
+    <string name="rating_high_to_low">Rating: High to Low</string>
+    <string name="price_low_to_high">Price: Low to High</string>
+    <string name="price_high_to_low">Price: High to Low</string>
+    <string name="most_sessions">Most Sessions</string>
+    <string name="no_tutors_found">No tutors found</string>
+    <string name="try_different_search">Try adjusting your search or filters</string>
+    <string name="all_subjects">All Subjects</string>
+
+    <!-- Tutor Detail -->
+    <string name="about">About</string>
+    <string name="subjects">Subjects</string>
+    <string name="availability">Availability</string>
+    <string name="reviews">Reviews</string>
+    <string name="book_session">Book Session</string>
+    <string name="per_hour">/hr</string>
+    <string name="sessions_completed">sessions completed</string>
+    <string name="verified_tutor">Verified Tutor</string>
+    <string name="response_time">Responds in %d min</string>
+    <string name="see_all_reviews">See All Reviews</string>
+    <string name="manage_subjects">Subjects You Teach</string>
+    <string name="add_subject">Add Subject</string>
+    <string name="subject_added">Subject added</string>
+    <string name="subject_exists">Subject already added</string>
+    <string name="subject_removed">Subject removed</string>
+    <string name="save_subjects">Save Subjects</string>
+    <string name="subjects_saved">Subjects updated</string>
+    <string name="error_no_subjects">Please add at least one subject.</string>
+
+    <!-- Book Session -->
+    <string name="select_date">Select Date</string>
+    <string name="select_time">Select Time</string>
+    <string name="session_details">Session Details</string>
+    <string name="subject_label">Subject</string>
+    <string name="duration">Duration</string>
+    <string name="notes">Notes (optional)</string>
+    <string name="price_summary">Price Summary</string>
+    <string name="continue_text">Continue</string>
+    <string name="confirm_booking">Confirm Booking</string>
+    <string name="booking_confirmed">Request Sent!</string>
+    <string name="booking_success_msg">Your booking request has been sent. You\'ll be notified once the tutor accepts.</string>
+    <string name="view_sessions">View Sessions</string>
+    <string name="back_to_home">Back to Home</string>
+    <string name="duration_30">30 minutes</string>
+    <string name="duration_60">1 hour</string>
+    <string name="duration_90">1.5 hours</string>
+    <string name="duration_120">2 hours</string>
+    <string name="no_times_available">No times available for this date</string>
+    <string name="step_format">Step %1$d of %2$d</string>
+
+    <!-- Sessions -->
+    <string name="upcoming">Upcoming</string>
+    <string name="past">Past</string>
+    <string name="cancelled">Cancelled</string>
+    <string name="no_sessions">No sessions yet</string>
+    <string name="cancel_session">Cancel Session</string>
+    <string name="cancel_confirm">Are you sure you want to cancel this session?</string>
+    <string name="yes_cancel">Yes, Cancel</string>
+    <string name="no_keep">No, Keep It</string>
+    <string name="rate_review">Rate &amp; Review</string>
+    <string name="join_session">Join</string>
+    <string name="session_cancelled">Session cancelled</string>
+
+    <!-- Wallet -->
+    <string name="wallet">Wallet</string>
+    <string name="balance">Balance</string>
+    <string name="add_funds">Add Funds</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="recent_transactions">Recent Transactions</string>
+    <string name="no_transactions">No transactions yet</string>
+    <string name="total_spent">Total Spent</string>
+    <string name="total_earned">Total Earned</string>
+    <string name="amount">Amount</string>
+    <string name="pending_amount">Pending</string>
+
+    <!-- Tutor Home -->
+    <string name="your_earnings">Your Earnings</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    <string name="total">Total</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="todays_schedule">Today\'s Schedule</string>
+    <string name="no_pending_requests">No pending requests</string>
+    <string name="no_sessions_today">No sessions scheduled for today</string>
+    <string name="active_students">Active Students</string>
+    <string name="completion_rate">Completion Rate</string>
+
+    <!-- Requests -->
+    <string name="pending">Pending</string>
+    <string name="accepted">Accepted</string>
+    <string name="declined">Declined</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="no_requests">No requests</string>
+    <string name="request_accepted">Request accepted</string>
+    <string name="request_declined">Request declined</string>
+
+    <!-- Schedule -->
+    <string name="schedule">Schedule</string>
+    <string name="set_availability">Set Availability</string>
+    <string name="monday">Monday</string>
+    <string name="tuesday">Tuesday</string>
+    <string name="wednesday">Wednesday</string>
+    <string name="thursday">Thursday</string>
+    <string name="friday">Friday</string>
+    <string name="saturday">Saturday</string>
+    <string name="sunday">Sunday</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="availability_saved">Availability saved</string>
+
+    <!-- Earnings -->
+    <string name="earnings">Earnings</string>
+    <string name="request_payout">Request Payout</string>
+    <string name="coming_soon">Coming Soon</string>
+    <string name="payout_coming_soon">Payout functionality will be available soon.</string>
+    <string name="ok">OK</string>
+
+    <!-- Messages -->
+    <string name="messages">Messages</string>
+    <string name="chat">Chat</string>
+    <string name="no_messages">No messages yet</string>
+    <string name="start_conversation">Start a conversation after booking a session</string>
+    <string name="type_message">Type a message…</string>
+    <string name="send">Send</string>
+
+    <!-- Profile -->
+    <string name="profile">Profile</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="save_profile">Save Profile</string>
+    <string name="profile_saved">Profile saved</string>
+    <string name="phone">Phone</string>
+    <string name="sign_out_confirm">Are you sure you want to sign out?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Rating -->
+    <string name="rate_your_session">Rate Your Session</string>
+    <string name="how_was_session">How was your session?</string>
+    <string name="write_review">Write a review (optional)</string>
+    <string name="submit_review">Submit Review</string>
+    <string name="review_submitted">Review submitted! Thank you.</string>
+    <string name="please_select_rating">Please select a rating</string>
+
+    <!-- Parent -->
+    <string name="my_children">My Children</string>
+    <string name="add_child">Add Child</string>
+    <string name="child">Child</string>
+    <string name="child_name">Child\'s Name</string>
+    <string name="child_grade">Grade</string>
+    <string name="child_age">Age</string>
+    <string name="child_added">Child added successfully</string>
+    <string name="recent_activity">Recent Activity</string>
+    <string name="activity_range">Timeframe</string>
+    <string name="no_children">No children added yet</string>
+    <string name="add_your_first_child">Add your first child to get started</string>
+
+    <!-- Admin -->
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="total_users">Total Users</string>
+    <string name="active_sessions">Active Sessions</string>
+    <string name="pending_verifications">Pending Verifications</string>
+    <string name="revenue">Revenue</string>
+    <string name="user_management">User Management</string>
+    <string name="tutor_verification">Tutor Verification</string>
+    <string name="analytics">Analytics</string>
+    <string name="system_logs">System Logs</string>
+    <string name="seed_demo_data">Seed Demo Data</string>
+    <string name="seeding_data">Seeding demo data…</string>
+    <string name="data_seeded">Demo data seeded successfully!</string>
+    <string name="search_users">Search users…</string>
+    <string name="suspend">Suspend</string>
+    <string name="activate">Activate</string>
+    <string name="approve">Approve</string>
+    <string name="reject">Reject</string>
+    <string name="tutor_verified">Tutor verified successfully</string>
+    <string name="tutor_rejected">Tutor application rejected</string>
+    <string name="no_pending_verifications">No pending verifications</string>
+    <string name="no_users_found">No users found</string>
+    <string name="new_users_this_week">New Users This Week</string>
+    <string name="total_sessions_label">Total Sessions</string>
+    <string name="total_revenue">Total Revenue</string>
+    <string name="no_logs">No logs available</string>
+
+    <!-- Notifications -->
+    <string name="notifications">Notifications</string>
+    <string name="no_notifications">No notifications</string>
+    <string name="mark_all_read">Mark All Read</string>
+
+    <!-- Empty States -->
+    <string name="empty_sessions_title">No Sessions</string>
+    <string name="empty_sessions_subtitle">You don\'t have any sessions yet</string>
+    <string name="empty_tutors_title">No Tutors Found</string>
+    <string name="empty_tutors_subtitle">Try adjusting your search criteria</string>
+    <string name="empty_messages_title">No Messages</string>
+    <string name="empty_messages_subtitle">Start chatting after booking a session</string>
+    <string name="empty_wallet_title">No Transactions</string>
+    <string name="empty_wallet_subtitle">Your transactions will appear here</string>
+
+    <!-- Errors -->
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_network">No internet connection. Please check your network.</string>
+    <string name="error_permission">You don\'t have permission for this action.</string>
+    <string name="error_not_found">The requested item was not found.</string>
+    <string name="error_auth">Please sign in to continue.</string>
+    <string name="error_email_in_use">An account with this email already exists.</string>
+    <string name="error_wrong_password">Incorrect email or password.</string>
+    <string name="error_user_not_found">No account found with this email.</string>
+    <string name="error_too_many_requests">Too many attempts. Please try again later.</string>
+    <string name="error_field_required">This field is required</string>
+    <string name="error_invalid_email">Please enter a valid email</string>
+    <string name="error_advisor_email_domain">Academic advisor email must end with @lums.edu.pk</string>
+    <string name="error_password_short">Password must be at least 8 characters</string>
+    <string name="error_passwords_dont_match">Passwords don\'t match</string>
+    <string name="error_accept_terms">Please accept the terms and conditions</string>
+    <string name="error_select_role">Please select a role</string>
+    <string name="error_select_academic_year">Please select an academic year</string>
+    <string name="error_invalid_access_code">Invalid access code</string>
+
+    <!-- Tabs -->
+    <string name="tab_upcoming">Upcoming</string>
+    <string name="tab_past">Past</string>
+    <string name="tab_cancelled">Cancelled</string>
+    <string name="tab_pending">Pending</string>
+    <string name="tab_accepted">Accepted</string>
+    <string name="tab_declined">Declined</string>
+
+    <!-- Session Actions -->
+    <string name="cancel_session_title">Cancel Session</string>
+    <string name="cancel_session_message">Are you sure you want to cancel this session? This action cannot be undone.</string>
+    <string name="request_updated">Request updated</string>
+    <string name="total_earnings">Total Earnings</string>
+    <string name="transactions">Transactions</string>
+
+    <!-- Tutor Detail Extra -->
+    <string name="review_count_format">(%d reviews)</string>
+    <string name="available_now">Available Now</string>
+    <string name="not_available">Not Available</string>
+    <string name="greeting_format">Hello, %s!</string>
+    <string name="duration_format">%d minutes</string>
+    <string name="select_date_prompt">Please select a date</string>
+    <string name="select_time_prompt">Please select a time</string>
+    <string name="select_subject_prompt">Please select a subject</string>
+    <string name="enter_child_email">Enter child\'s email address</string>
+    <string name="child_email">Child\'s Email</string>
+    <string name="avg_session_rating">Avg Session Rating</string>
+    <string name="activity_logs">Activity Logs</string>
+
+    <!-- Misc -->
+    <string name="book">Book</string>
+    <string name="loading">Loading…</string>
+    <string name="retry">Retry</string>
+    <string name="dollar_format">$%s</string>
+    <string name="rate_format">$%.0f/hr</string>
+    <string name="rating_format">%.1f</string>
+    <string name="reviews_count_format">(%d reviews)</string>
+    <string name="sessions_count_format">%d sessions</string>
+    <string name="unread_count_format">%d</string>
+    <string name="today">Today</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="just_now">Just now</string>
+    <string name="minutes_ago">%d min ago</string>
+    <string name="hours_ago">%dh ago</string>
+    <string name="error_required_fields">Please fill in all required fields.</string>
+    <string name="verify_tutor_prompt">Would you like to approve or reject %s?</string>
+    <string name="add">Add</string>
+    <string name="sort_rating">Highest Rated</string>
+    <string name="sort_price_low">Price: Low to High</string>
+    <string name="sort_price_high">Price: High to Low</string>
+    <string name="tutor_label">Tutor</string>
+    <string name="select_subject">Select Subject</string>
+    <string name="session_notes">Notes (optional)</string>
+    <string name="filter_all">All</string>
+    <string name="filter_math">Math</string>
+    <string name="filter_science">Science</string>
+    <string name="filter_english">English</string>
+    <string name="filter_cs">CS</string>
+    <string name="rate_and_review">Rate &amp; Review</string>
+    <string name="greeting_default">Hello!</string>
+    <string name="home_subtitle_student">Ready to learn something new?</string>
+    <string name="my_sessions">My Sessions</string>
+    <string name="wallet_balance">Wallet Balance</string>
+    <string name="see_all">See All</string>
+    <string name="total_sessions">Total Sessions</string>
+    <string name="today_schedule">Today\'s Schedule</string>
+    <string name="child_sessions">Child Sessions</string>
+    <string name="no_child_sessions">No sessions found for this student.</string>
+    <string name="parent_link_requests">Parent Link Requests</string>
+    <string name="parent_link_requests_subtitle">Approve or reject parent access requests for your account.</string>
+    <string name="no_parent_link_requests">No pending parent link requests</string>
+    <string name="advisor_link_requests">Advisor Link Requests</string>
+    <string name="advisor_link_requests_subtitle">Approve or reject academic advisor link requests for your account.</string>
+    <string name="no_advisor_link_requests">No pending advisor link requests</string>
+    <string name="no_recent_activity">No recent activity yet</string>
+    <string name="no_recent_activity_subtitle">Recent sessions for your linked children will appear here.</string>
+    <string name="child_label_format">Child: %1$s</string>
+
+    <!-- Additional filter chips -->
+    <string name="filter_history">History</string>
+    <string name="filter_physics">Physics</string>
+    <string name="filter_chemistry">Chemistry</string>
+    <string name="filter_rating_any">Any Rating</string>
+    <string name="filter_rating_4">4+ Rating</string>
+    <string name="filter_rating_45">4.5+ Rating</string>
+    <string name="filter_price_any">Any Price</string>
+    <string name="filter_price_25">Under $25/hr</string>
+    <string name="filter_price_50">Under $50/hr</string>
+    <string name="filter_available_only">Available Only</string>
+
+    <!-- Student Home Redesign -->
+    <string name="quick_actions">Quick Actions</string>
+    <string name="action_find_tutor">Find a Tutor</string>
+    <string name="action_my_sessions">My Sessions</string>
+    <string name="action_messages">Messages</string>
+    <string name="action_wallet">Wallet</string>
+    <string name="view_all_arrow">View All &#8594;</string>
+    <string name="see_all_sessions">See All &#8594;</string>
+    <string name="find_tutor_hint">Search by name or subject&#8230;</string>
+    <string name="find_tutor_title">Find a Tutor</string>
+    <string name="find_tutor_subtitle">Connect with expert tutors</string>
+    <string name="n_tutors_format">Showing %d tutors</string>
+    <string name="no_tutors_subtitle">Try adjusting your search or filters</string>
+    <string name="clear_filters">Clear Filters</string>
+    <string name="pending_verification">Pending Verification</string>
+    <string name="stat_sessions">%d Sessions</string>
+    <string name="stat_rating">%.1f &#9733; Rating</string>
+    <string name="stat_upcoming">%d Upcoming</string>
+
+    <!-- Sessions Redesign -->
+    <string name="my_sessions_subtitle">Track your learning journey</string>
+    <string name="tab_completed">Completed</string>
+    <string name="session_with_tutor">with %s</string>
+    <string name="no_completed_sessions">Completed sessions will appear here</string>
+    <string name="no_cancelled_sessions">No cancelled sessions — great job!</string>
+    <string name="session_confirmed">Confirmed</string>
+    <string name="session_pending">Pending</string>
+    <string name="session_completed">Completed</string>
+    <string name="view_details">View Details</string>
+    <string name="rate_session">Rate Session</string>
+    <string name="rebook">Rebook</string>
+    <string name="session_active">Active</string>
+    <string name="payment_pending">Payment pending</string>
+    <string name="payment_received">Payment received</string>
+    <string name="view_profile">View Profile</string>
+    <string name="booked">Booked</string>
+    <string name="receipt_details">Receipt Details</string>
+    <string name="receipt_id">Receipt ID</string>
+    <string name="transaction_id">Transaction ID</string>
+    <string name="session_id">Session ID</string>
+    <string name="created_at">Created At</string>
+    <string name="description">Description</string>
+    <string name="status">Status</string>
+    <string name="type">Type</string>
+    <string name="report_user">Report User</string>
+    <string name="report_message">Report Message</string>
+    <string name="report_reason_hint">Reason (required)</string>
+    <string name="report_submitted">Report submitted. Our team will review it.</string>
+    <string name="report_failed">Failed to submit report.</string>
+    <string name="report_category_abuse">Abusive behavior</string>
+    <string name="report_category_spam">Spam or scam</string>
+    <string name="report_category_inappropriate">Inappropriate content</string>
+    <string name="submit">Submit</string>
+    <string name="sessions_completed_count">%1$d completed sessions</string>
+    <string name="sessions_cancelled_count">%1$d cancelled sessions</string>
+    <string name="subjects_studied">Subjects Studied</string>
+
+    <!-- Profile Redesign -->
+    <string name="account_info">Account Information</string>
+    <string name="learning_stats">Learning Stats</string>
+    <string name="canyon_wallet">Canyon Wallet</string>
+    <string name="top_up">Top Up</string>
+    <string name="history">History</string>
+    <string name="change_password">Change Password</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="not_set">Not set</string>
+    <string name="update_profile_subtitle">Keep your student details up to date.</string>
+    <string name="member_since">Member since %s</string>
+    <string name="total_hours">Total Hours</string>
+    <string name="subjects_label_simple">Subjects</string>
+    <string name="reviews_given">Reviews Given</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="bio_hint">Tell tutors about yourself…</string>
+    <string name="school">School or University</string>
+    <string name="grade_year">Grade or Year</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="remove_photo">Remove Photo</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_from_gallery">Choose from Gallery</string>
+
+    <!-- Book Session Redesign -->
+    <string name="step_date">Date</string>
+    <string name="step_time">Time</string>
+    <string name="step_confirm">Confirm</string>
+    <string name="choose_a_date">Choose a Date</string>
+    <string name="select_time_slot">Select a Time Slot</string>
+    <string name="confirm_your_booking">Confirm Your Booking</string>
+    <string name="session_duration">Session Duration</string>
+    <string name="add_tutor_note">Add a note for your tutor (optional)</string>
+    <string name="booking_confirmed_subtitle">Your session has been booked.</string>
+    <string name="view_my_sessions">View My Sessions</string>
+    <string name="continue_to_time">Continue to Time</string>
+    <string name="review_booking">Review Booking</string>
+    <string name="edit_details">Edit Details</string>
+    <string name="no_slots_available">No available slots for this date</string>
+    <string name="choose_another_date">Choose another date</string>
+    <string name="price_total">Total Due</string>
+    <string name="duration_45">45 min</string>
+
+    <!-- Time Slot Adapter -->
+    <string name="slot_booked">Booked</string>
+    <string name="slot_available">Available</string>
+    <string name="slot_selected">Selected</string>
+
+    <!-- Student Home Redesign v2 -->
+    <string name="good_morning">Good morning</string>
+    <string name="wallet_balance_label">WALLET BALANCE</string>
+    <string name="wallet_low_warning">Minimum $20 needed to book sessions.</string>
+    <string name="see_all_arrow">See all &#8594;</string>
+    <string name="browse_all_arrow">Browse all &#8594;</string>
+    <string name="confirm_and_pay">Confirm &amp; Pay</string>
+    <string name="advisor_banner_title">Advisor Recommendations</string>
+    <string name="advisor_banner_subtitle">3 tutors recommended by Dr. Martinez</string>
+    <string name="action_analytics">Analytics</string>
+    <string name="action_groups">Groups</string>
+    <string name="per_hour_suffix">/hr</string>
+
+    <!-- Requests Redesign -->
+    <string name="requests_title">Tutor Dashboard</string>
+    <string name="session_requests">Session Requests</string>
+    <string name="session_requests_subtitle">Review and respond to session requests</string>
+
+    <!-- Tutor Dashboard Redesign -->
+    <string name="tutor_dashboard">Tutor Dashboard</string>
+    <string name="earned_this_month_label">EARNED THIS MONTH</string>
+    <string name="earnings_trend">↑ 18% vs last month</string>
+    <string name="pending_label">PENDING</string>
+    <string name="new_requests">New requests</string>
+    <string name="tutor_stat_rating">Rating</string>
+    <string name="stat_sessions_count">Sessions</string>
+    <string name="stat_students">Students</string>
+    <string name="stat_completion">Completion</string>
+    <string name="stat_response_time">Resp. Time</string>
+    <string name="stat_week_streak">Week Streak</string>
+    <string name="todays_sessions">Today\'s Sessions</string>
+    <string name="full_schedule_arrow">Full schedule →</string>
+    <string name="earnings_this_week">Earnings This Week</string>
+    <string name="availability_subtitle_format">%d slots marked available this week</string>
+    <string name="legend_available">Available</string>
+    <string name="legend_open">Open</string>
+    <string name="save_availability">Save Availability</string>
+    <string name="action_profile">Profile</string>
+
+    <!-- Schedule and Earnings Screen Headers -->
+    <string name="schedule_title">My Schedule</string>
+    <string name="schedule_subtitle">Your upcoming and past sessions</string>
+    <string name="wallet_title">Earnings &amp; Wallet</string>
+    <string name="wallet_subtitle">Track your tutoring income</string>
+
+    <!-- Session workflow -->
+    <string name="no_pending_sessions">No Pending Sessions</string>
+    <string name="pay_and_confirm">Pay &amp; Confirm Session</string>
+    <string name="pay_session_message">Confirm payment of %1$s from your wallet to secure this session.</string>
+    <string name="confirm_pay">Confirm Payment</string>
+    <string name="awaiting_tutor_acceptance">Waiting for tutor to accept</string>
+    <string name="awaiting_payment">Accepted — payment required</string>
+    <string name="mark_complete_title">Mark Session Complete?</string>
+    <string name="mark_complete_message">Confirm that this session has been completed.</string>
+    <string name="yes_complete">Mark Complete</string>
+    <string name="insufficient_balance">Insufficient wallet balance. Please top up your wallet.</string>
+    <string name="payment_success">Payment successful!</string>
+    <string name="top_up_success">Wallet topped up successfully!</string>
+    <string name="my_earnings">My Earnings</string>
+    <string name="available_balance">Available Balance</string>
+    <string name="last_month">Last Month</string>
+    <string name="all_time">All Time</string>
+    <string name="payout_confirm_title">Request Payout</string>
+    <string name="payout_confirm_message">Payout of %1$s will be completed in simulation mode.</string>
+    <string name="payout_requested_success">Simulated payout completed.</string>
+    <string name="tutor_profile">Tutor Profile</string>
+    <string name="student_label">Student</string>
+    <string name="accept_request">Accept Request</string>
+    <string name="decline_request">Decline Request</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="cancel_with_refund">Cancel (Refund)</string>
+    <string name="session_completed_info">Session completed on %1$s</string>
+    <string name="edit_tutor_profile_subtitle">Keep your tutor profile and rates up to date.</string>
+    <string name="subjects_comma_hint">Subjects (comma separated)</string>
+    <string name="save_profile_success">Profile updated successfully.</string>
+    <string name="new_request">New Request</string>
+    <string name="you_will_earn">You\'ll earn</string>
+    <string name="students_note">Student\'s note</string>
+    <string name="tap_to_view_full_details">Tap card to view full details</string>
+    <string name="decline_with_symbol">Decline</string>
+    <string name="accept_with_symbol">Accept</string>
+    <string name="accept_session">Accept Session</string>
+    <string name="accept_session_request_title">Accept Session Request</string>
+    <string name="accept_session_request_message">Accept %1$s\'s request for %2$s on %3$s at %4$s?</string>
+    <string name="decline_request_message">Decline %1$s\'s session request?</string>
+    <string name="decline_reason_optional">Reason (optional)</string>
+    <string name="decline_reason_hint">e.g. Schedule conflict, not my subject area...</string>
+    <string name="general_subject">General</string>
+    <string name="request_accepted_tutor">Session accepted! Student will be notified to pay.</string>
+    <string name="pending_requests_default">0 pending requests</string>
+    <string name="requests_empty_subtitle">New booking requests from students will appear here</string>
+    <string name="empty_requests_emoji"></string>
+    <string name="minutes_ago_short">%1$dm ago</string>
+    <string name="days_ago_short">%1$dd ago</string>
+    <string name="duration_minutes_format">%1$d minutes</string>
+    <string name="home_session_detail_format">%1$s • %2$s • %3$s • %4$d min</string>
+    <string name="message_student">Message</string>
+    <string name="session_time_range_format">%1$s - %2$s</string>
+    <string name="hourly_rate_format">$%.2f/hr</string>
+    <string name="payment">Payment</string>
+    <string name="payment_received_detail">Paid by student</string>
+    <string name="payment_awaiting_detail">Awaiting payment</string>
+    <string name="status_pending_with_icon">Pending</string>
+    <string name="status_confirmed_with_icon">Confirmed</string>
+    <string name="status_awaiting_payment">Awaiting Payment</string>
+    <string name="status_completed_with_icon">Completed</string>
+    <string name="status_cancelled_with_icon">Cancelled</string>
+    <string name="awaiting_payment_info">Waiting for student to complete payment</string>
+    <string name="mark_session_complete">Mark Session as Complete</string>
+    <string name="accept_session_detail_message">Accept %1$s\'s request?\n\nSubject: %2$s\nDate: %3$s\nTime: %4$s\nDuration: %5$d min\nYou\'ll earn: %6$s</string>
+    <string name="mark_complete_detail_message">Mark this session with %1$s as complete?</string>
+    <string name="cancel_with_refund_message">Cancel this session? The student will receive a full refund of %1$s.</string>
+    <string name="cancelled_with_reason">Cancelled. Reason: %1$s</string>
+    <string name="session_marked_complete_success">Session marked as complete.</string>
+    <string name="good_afternoon">Good afternoon</string>
+    <string name="good_evening">Good evening</string>
+    <string name="my_schedule">My Schedule</string>
+    <string name="my_profile">My Profile</string>
+    <string name="find_tutor">Find a Tutor</string>
+    <string name="my_wallet">My Wallet</string>
+    <string name="payment_required">Payment Required</string>
+    <string name="pay_now">Pay Now</string>
+    <string name="cancel_request">Cancel Request</string>
+    <string name="message_tutor">Message Tutor</string>
+    <string name="leave_review">Leave a Review</string>
+    <string name="full_schedule">Full schedule</string>
+    <string name="browse_all">Browse all</string>
+    <string name="earned_this_month">Earned This Month</string>
+    <string name="today_sessions">Today\'s Sessions</string>
+    <string name="session_detail">Session Details</string>
+    <string name="student_info">Student Information</string>
+    <string name="session_earnings">Session Earnings</string>
+    <string name="refund_notice">Refund will be returned to student\'s wallet</string>
+    <string name="confirm_accept">Accept this session request?</string>
+    <string name="confirm_decline">Decline this request?</string>
+    <string name="confirm_complete">Mark this session as complete?</string>
+    <string name="confirm_cancel_paid">Cancel session? The student will receive a full refund.</string>
+    <string name="confirm_cancel_unpaid">Cancel this session request?</string>
+    <string name="top_up_wallet">Top Up Wallet</string>
+    <string name="request_sent">Session request sent!</string>
+    <string name="request_sent_subtitle">Waiting for %1$s to confirm your session.</string>
+    <string name="session_accepted">Session accepted! Student will be notified to pay.</string>
+    <string name="session_declined">Request declined.</string>
+    <string name="session_completed_msg">Session marked as complete!</string>
+    <string name="session_cancelled_msg">Session cancelled.</string>
+    <string name="session_cancelled_refund">Session cancelled. Refund issued to student\'s wallet.</string>
+    <string name="student_review_received">Student submitted a review.</string>
+    <string name="student_review_not_submitted">Student has not submitted a review yet.</string>
+    <string name="student_review_rating_format">Student rating: %1$.1f ★</string>
+    <string name="error_load_schedule_failed">Unable to load your schedule. Please try again.</string>
+    <string name="error_save_availability_failed">Unable to save availability. Please try again.</string>
+    <string name="optional_reason">Reason (optional)</string>
+    <string name="note_hint">e.g. Topics to cover, what you need help with…</string>
+    <string name="payout_method">Payout Method</string>
+    <string name="no_payout_method">No payout method on file</string>
+    <string name="manage">Manage</string>
+    <string name="add_payout_method">Add Payout Method</string>
+    <string name="account_holder_name">Account holder name</string>
+    <string name="institution_name">Institution name</string>
+    <string name="routing_last4">Routing last 4</string>
+    <string name="account_last4">Account last 4</string>
+    <string name="save_payout_method">Save Payout Method</string>
+    <string name="payout_method_saved">Payout method saved.</string>
+    <string name="payout_method_required">Add a payout method before requesting a payout.</string>
+    <string name="no_blocked_slots">No one-off blocked slots</string>
+    <string name="block_time">Block Time</string>
+    <string name="payout_history">Payout History</string>
+    <string name="no_payouts">No payout requests yet.</string>
+    <string name="pending_earnings_zero">Pending earnings: $0.00</string>
+    <string name="pending_earnings_format">Pending earnings: %1$s</string>
+    <string name="student_request_profile">Student Request Profile</string>
+    <string name="requested_session">Requested Session</string>
+    <string name="past_activity">Past Activity</string>
+    <string name="completed_sessions_short">Completed: %1$d</string>
+    <string name="cancelled_sessions_short">Cancelled: %1$d</string>
+    <string name="subjects_requested">Subjects: %1$s</string>
+    <string name="view_student_profile">View Student</string>
+    <string name="student_profile_private_note">Only session-relevant student information is shown here.</string>
+    <string name="request_student_link_title">Request Student Link</string>
+    <string name="request_student_link_message">Enter the student email to send a link request.</string>
+    <string name="student_email_hint">Student email</string>
+    <string name="send_request">Send Request</string>
+    <string name="add_another_student_title">Need to add another student?</string>
+    <string name="add_another_student_subtitle">Send a link request and wait for the student to accept.</string>
+    <string name="add_another_child_title">Need to add another child?</string>
+    <string name="add_another_child_subtitle">Send a link request and wait for the student to accept.</string>
+    <string name="request_child_link_title">Request Child Link</string>
+    <string name="request_child_link_message">Enter your child\'s student email to send a link request.</string>
+</resources>

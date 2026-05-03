@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_tutor"
+    app:startDestination="@id/nav_home">
+
+    <fragment android:id="@+id/nav_home"
+        android:name="com.canyon.tutoring.ui.tutor.TutorHomeFragment"
+        android:label="@string/nav_home"
+        tools:layout="@layout/fragment_tutor_home">
+        <action android:id="@+id/action_tutorHome_to_sessionDetail"
+            app:destination="@id/tutorSessionDetailFragment" />
+        <action android:id="@+id/action_home_to_availability"
+            app:destination="@id/availabilityFragment" />
+        <action android:id="@+id/action_home_to_requests"
+            app:destination="@id/nav_requests" />
+        <action android:id="@+id/action_home_to_profile"
+            app:destination="@id/nav_profile" />
+        <action android:id="@+id/action_home_to_notifications"
+            app:destination="@id/nav_notifications" />
+    </fragment>
+
+    <fragment android:id="@+id/tutorSessionDetailFragment"
+        android:name="com.canyon.tutoring.ui.tutor.TutorSessionDetailFragment"
+        android:label="@string/session_details"
+        tools:layout="@layout/fragment_tutor_session_detail">
+        <argument android:name="sessionId" app:argType="string" />
+        <action android:id="@+id/action_tutor_session_to_chat"
+            app:destination="@id/chatFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/nav_requests"
+        android:name="com.canyon.tutoring.ui.tutor.TutorRequestsFragment"
+        android:label="@string/nav_requests"
+        tools:layout="@layout/fragment_tutor_requests">
+        <action android:id="@+id/action_tutorRequests_to_sessionDetail"
+            app:destination="@id/tutorSessionDetailFragment" />
+        <action android:id="@+id/action_tutorRequests_to_studentProfile"
+            app:destination="@id/studentRequestProfileFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/studentRequestProfileFragment"
+        android:name="com.canyon.tutoring.ui.tutor.StudentRequestProfileFragment"
+        android:label="@string/student_request_profile"
+        tools:layout="@layout/fragment_student_request_profile">
+        <argument android:name="sessionId" app:argType="string" />
+        <argument android:name="studentId" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <fragment android:id="@+id/nav_schedule"
+        android:name="com.canyon.tutoring.ui.tutor.TutorScheduleFragment"
+        android:label="@string/nav_schedule"
+        tools:layout="@layout/fragment_tutor_schedule">
+        <action android:id="@+id/action_schedule_to_session_detail"
+            app:destination="@id/tutorSessionDetailFragment" />
+        <action android:id="@+id/action_tutorSchedule_to_sessionDetail"
+            app:destination="@id/tutorSessionDetailFragment" />
+        <action android:id="@+id/action_schedule_to_availability"
+            app:destination="@id/availabilityFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/nav_wallet"
+        android:name="com.canyon.tutoring.ui.tutor.TutorWalletFragment"
+        android:label="@string/nav_wallet"
+        tools:layout="@layout/fragment_tutor_wallet" />
+
+    <fragment android:id="@+id/nav_profile"
+        android:name="com.canyon.tutoring.ui.tutor.TutorProfileFragment"
+        android:label="@string/nav_profile"
+        tools:layout="@layout/fragment_tutor_profile">
+        <action android:id="@+id/action_profile_to_edit"
+            app:destination="@id/tutorEditProfileFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/tutorEditProfileFragment"
+        android:name="com.canyon.tutoring.ui.tutor.TutorEditProfileFragment"
+        android:label="@string/edit_profile"
+        tools:layout="@layout/fragment_tutor_edit_profile" />
+
+    <fragment android:id="@+id/nav_messages"
+        android:name="com.canyon.tutoring.ui.shared.MessagesFragment"
+        android:label="@string/nav_messages"
+        tools:layout="@layout/fragment_messages">
+        <action android:id="@+id/action_messages_to_chat" app:destination="@id/chatFragment" />
+    </fragment>
+
+    <fragment android:id="@+id/chatFragment"
+        android:name="com.canyon.tutoring.ui.shared.ChatFragment"
+        android:label="@string/chat"
+        tools:layout="@layout/fragment_chat">
+        <argument android:name="chatId" app:argType="string" android:defaultValue="" />
+        <argument android:name="otherUserName" app:argType="string" android:defaultValue="" />
+        <argument android:name="otherUserId" app:argType="string" android:defaultValue="" />
+    </fragment>
+
+    <fragment android:id="@+id/availabilityFragment"
+        android:name="com.canyon.tutoring.ui.tutor.AvailabilityFragment"
+        android:label="@string/availability"
+        tools:layout="@layout/fragment_availability"/>
+
+    <fragment android:id="@+id/nav_notifications"
+        android:name="com.canyon.tutoring.ui.shared.NotificationsFragment"
+        android:label="@string/notifications"
+        tools:layout="@layout/fragment_notifications" />
+
+    <fragment android:id="@+id/receiptDetailFragment"
+        android:name="com.canyon.tutoring.ui.shared.ReceiptDetailFragment"
+        android:label="@string/receipt_details"
+        tools:layout="@layout/fragment_receipt_detail">
+        <argument android:name="transactionId" app:argType="string" />
+    </fragment>
+</navigation>

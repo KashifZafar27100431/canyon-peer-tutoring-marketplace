@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "30437763232",
+    "project_id": "canyon-peer-tutoring",
+    "storage_bucket": "canyon-peer-tutoring.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:30437763232:android:f28072972bd8ea47a7c1c5",
+        "android_client_info": {
+          "package_name": "com.canyon.tutoring"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTyP0Re-VtTgleGi6iwfLdeJunhkECIjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

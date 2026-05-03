@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/sort_rating"
+        android:title="@string/sort_rating" />
+    <item
+        android:id="@+id/sort_price_low"
+        android:title="@string/sort_price_low" />
+    <item
+        android:id="@+id/sort_price_high"
+        android:title="@string/sort_price_high" />
+</menu>

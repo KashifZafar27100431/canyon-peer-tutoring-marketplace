@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/page_padding">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/choose_your_role"
+            android:textColor="@color/colorTextPrimary"
+            android:textSize="@dimen/text_headline"
+            android:textStyle="bold" />
+
+        <androidx.gridlayout.widget.GridLayout
+            xmlns:grid="http://schemas.android.com/apk/res-auto"
+            android:id="@+id/gridRoles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_lg"
+            grid:columnCount="2"
+            grid:useDefaultMargins="true">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardStudent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                grid:layout_columnWeight="1"
+                grid:layout_gravity="fill_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="@dimen/spacing_lg">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_student" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm" android:text="@string/student"
+                        android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body_large" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/student_desc" android:textColor="@color/colorTextSecondary"
+                        android:textSize="@dimen/text_caption" android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardTutor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                grid:layout_columnWeight="1"
+                grid:layout_gravity="fill_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="@dimen/spacing_lg">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_work" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm" android:text="@string/tutor"
+                        android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body_large" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/tutor_desc" android:textColor="@color/colorTextSecondary"
+                        android:textSize="@dimen/text_caption" android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardParent"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                grid:layout_columnWeight="1"
+                grid:layout_gravity="fill_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="@dimen/spacing_lg">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_parent" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm" android:text="@string/parent"
+                        android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body_large" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/parent_desc" android:textColor="@color/colorTextSecondary"
+                        android:textSize="@dimen/text_caption" android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAdvisor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                grid:layout_columnWeight="1"
+                grid:layout_gravity="fill_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="@dimen/spacing_lg">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_advisor" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm" android:text="@string/advisor"
+                        android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body_large" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/advisor_desc" android:textColor="@color/colorTextSecondary"
+                        android:textSize="@dimen/text_caption" android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAdmin"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:visibility="gone"
+                grid:layout_columnWeight="1"
+                grid:layout_gravity="fill_horizontal">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center" android:padding="@dimen/spacing_lg">
+                    <ImageView android:layout_width="48dp" android:layout_height="48dp" android:src="@drawable/ic_settings" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:layout_marginTop="@dimen/spacing_sm" android:text="@string/admin"
+                        android:textColor="@color/colorTextPrimary" android:textSize="@dimen/text_body_large" android:textStyle="bold" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="@string/admin_desc" android:textColor="@color/colorTextSecondary"
+                        android:textSize="@dimen/text_caption" android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </androidx.gridlayout.widget.GridLayout>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNext"
+            style="@style/Widget.Canyon.Button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_xl"
+            android:text="@string/next" />
+    </LinearLayout>
+</ScrollView>
